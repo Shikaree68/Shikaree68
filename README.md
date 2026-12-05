@@ -1,3 +1,5 @@
+<p align="center"><sub><b>Русский</b> · <a href="README.en.md">English</a></sub></p>
+
 <h1 align="center">Дмитрий Сычёв</h1>
 
 <p align="center">
@@ -37,20 +39,20 @@
 
 ## Избранные проекты
 
-| Проект | Стек | О чём |
-| :--- | :--- | :--- |
-| **[Battle City](https://github.com/Shikaree68/battle_city)** | C++20 · OpenGL 4.6 · GLFW | Учебный клон классики: игровой цикл, спрайтовый рендер, AABB-физика, уровни из JSON |
-| **[AT-Modem Simulator](https://github.com/Shikaree68/at-modem-simulator)** | C++20 · Linux · POSIX | Эмулятор AT-модема: TTY/termios, собственный regex-движок с backtracking, юнит-тесты |
-| **[STM32 Barcode Reader](https://github.com/Shikaree68/stm32_barcode_reader_plugin)** | C · STM32F429 · FreeRTOS | Подключение USB-сканера штрихкодов и вывод данных на экран |
-| **[cpp_join_server](https://github.com/Shikaree68/cpp_join_server)** | C++20 · Boost.Asio | Асинхронный TCP-сервер: таблицы, пересечение и симметрическая разность множеств |
-| **[Transport Catalogue](https://github.com/Shikaree68/cpp-transport-catalogue)** | C++ · Protobuf · JSON · SVG | Маршрутизатор по транспортной базе с построением карты кратчайшего маршрута |
-| **[Spreadsheet](https://github.com/Shikaree68/cpp-spreadsheet)** | C++ | Табличный процессор с формулами без GUI: парсинг выражений и вычисление ячеек |
+| Проект | Стек | О чём | Статус |
+| :--- | :--- | :--- | :--- |
+| **[Battle City](https://github.com/Shikaree68/battle_city)** | C++20 · OpenGL 4.6 · GLFW | Учебный клон классики: игровой цикл, спрайтовый рендер, AABB-физика, уровни из JSON | [![CI](https://github.com/Shikaree68/battle_city/actions/workflows/ci.yml/badge.svg)](https://github.com/Shikaree68/battle_city/actions/workflows/ci.yml) [![Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue?style=flat-square)](https://github.com/Shikaree68/battle_city/blob/main/LICENSE) |
+| **[AT-Modem Simulator](https://github.com/Shikaree68/at-modem-simulator)** | C++20 · Linux · POSIX | Эмулятор AT-модема: TTY/termios, собственный regex-движок с backtracking, юнит-тесты | [![CI](https://github.com/Shikaree68/at-modem-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/Shikaree68/at-modem-simulator/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/Shikaree68/at-modem-simulator/blob/main/LICENSE) |
+| **[STM32 Barcode Reader](https://github.com/Shikaree68/stm32_barcode_reader_plugin)** | C · STM32F429 · FreeRTOS | Подключение USB-сканера штрихкодов и вывод данных на экран | [![MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/Shikaree68/stm32_barcode_reader_plugin/blob/main/LICENSE) |
+| **[cpp_join_server](https://github.com/Shikaree68/cpp_join_server)** | C++20 · Boost.Asio | Асинхронный TCP-сервер: таблицы, пересечение и симметрическая разность множеств | [![CI](https://github.com/Shikaree68/cpp_join_server/actions/workflows/ci.yml/badge.svg)](https://github.com/Shikaree68/cpp_join_server/actions/workflows/ci.yml) |
+| **[Transport Catalogue](https://github.com/Shikaree68/cpp-transport-catalogue)** | C++ · Protobuf · JSON · SVG | Маршрутизатор по транспортной базе с построением карты кратчайшего маршрута | Учебный проект |
+| **[Spreadsheet](https://github.com/Shikaree68/cpp-spreadsheet)** | C++ | Табличный процессор с формулами без GUI: парсинг выражений и вычисление ячеек | [![CI](https://github.com/Shikaree68/cpp-spreadsheet/actions/workflows/ci.yml/badge.svg)](https://github.com/Shikaree68/cpp-spreadsheet/actions/workflows/ci.yml) |
 
 ## Сейчас
 
-- Углубляюсь в embedded: STM32, FreeRTOS, USB Host.
-- Развиваю Battle City: тесты, кроссплатформенная сборка, игровая логика.
-- Изучаю архитектуру C++-проектов и автоматическое тестирование.
+- Развиваю **Battle City**: выношу игровую логику в отдельную библиотеку, добавляю тесты на GoogleTest + CTest и CI.
+- Углубляюсь в embedded: STM32, FreeRTOS, USB Host, прошивки на C.
+- Ищу позицию C++-разработчика в системном ПО, embedded или компьютерной графике.
 
 <details>
 <summary><b>Другие учебные и тестовые проекты</b></summary>
