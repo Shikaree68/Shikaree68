@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/Shikaree68?tab=repositories">
-    <img src="https://img.shields.io/badge/Проекты-18-181717?style=flat-square&logo=github&logoColor=white" alt="Проекты">
+    <img src="https://img.shields.io/badge/Проекты-181717?style=flat-square&logo=github&logoColor=white" alt="Проекты">
   </a>
   <a href="#избранные-проекты">
     <img src="https://img.shields.io/badge/Избранное-6-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="Избранное">
@@ -67,6 +67,15 @@
 </details>
 
 ---
+
+<p align="center">
+  <a href="https://t.me/Shikaree68">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram">
+  </a>
+  <a href="https://www.linkedin.com/in/shikaree">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+</p>
 
 <p align="center">
   <i>Открыт к интересным задачам на C++: системное ПО, embedded, компьютерная графика.</i>
