@@ -58,6 +58,7 @@ and custom algorithms.
 <summary><b>Other educational and test projects</b></summary>
 
 - [cpp-search-server](https://github.com/Shikaree68/cpp-search-server) — search server with document indexing and ranking.
+- [cpp-calculator](https://github.com/Shikaree68/cpp-calculator) — expression calculator in C++.
 - [cpp-simple-vector](https://github.com/Shikaree68/cpp-simple-vector) and [cpp-advanced-vector](https://github.com/Shikaree68/cpp-advanced-vector) — custom `vector` container implementations.
 - [Optional](https://github.com/Shikaree68/Optional) — `std::optional` implementation.
 - [cpp-single-linked-list](https://github.com/Shikaree68/cpp-single-linked-list) — singly linked list.
@@ -65,6 +66,9 @@ and custom algorithms.
 - [DepthOfMarket](https://github.com/Shikaree68/DepthOfMarket) — order book.
 - [CurvesTestTask](https://github.com/Shikaree68/CurvesTestTask) — curves, DLL and parallel computation.
 - [stm32_simple_task_pwm](https://github.com/Shikaree68/stm32_simple_task_pwm) — STM32: USB CDC and PWM triggered by an AT command.
+- [fly_bird](https://github.com/Shikaree68/fly_bird) — educational Flappy Bird-style 2D game.
+- [summer_school_platformer_2d](https://github.com/Shikaree68/summer_school_platformer_2d) — 2D platformer made with Unity.
+- [corobus](https://github.com/Shikaree68/corobus) — Linux system programming course assignments.
 
 </details>
 
