@@ -7,6 +7,9 @@
 </p>
 
 <p align="center">
+  <a href="https://shikaree68.github.io/">
+    <img src="https://img.shields.io/badge/Сайт-4F8CFF?style=flat-square&logo=googlechrome&logoColor=white" alt="Сайт-портфолио">
+  </a>
   <a href="https://github.com/Shikaree68?tab=repositories">
     <img src="https://img.shields.io/badge/Проекты-181717?style=flat-square&logo=github&logoColor=white" alt="Проекты">
   </a>
@@ -21,6 +24,8 @@
 программировании и микроконтроллерах STM32. Люблю задачи, где нужно понять,
 как всё устроено под капотом: от TTY и системных вызовов до OpenGL и
 собственных алгоритмов.
+
+Портфолио с описанием проектов: **<https://shikaree68.github.io/>**.
 
 ## Стек
 
@@ -43,14 +48,14 @@
 | :--- | :--- | :--- | :--- |
 | **[Battle City](https://github.com/Shikaree68/battle_city)** | C++20 · OpenGL 4.6 · GLFW | Учебный клон классики: игровой цикл, спрайтовый рендер, AABB-физика, уровни из JSON | [![CI](https://github.com/Shikaree68/battle_city/actions/workflows/ci.yml/badge.svg)](https://github.com/Shikaree68/battle_city/actions/workflows/ci.yml) [![Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue?style=flat-square)](https://github.com/Shikaree68/battle_city/blob/main/LICENSE) |
 | **[AT-Modem Simulator](https://github.com/Shikaree68/at-modem-simulator)** | C++20 · Linux · POSIX | Эмулятор AT-модема: TTY/termios, собственный regex-движок с backtracking, юнит-тесты | [![CI](https://github.com/Shikaree68/at-modem-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/Shikaree68/at-modem-simulator/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/Shikaree68/at-modem-simulator/blob/main/LICENSE) |
-| **[STM32 Barcode Reader](https://github.com/Shikaree68/stm32_barcode_reader_plugin)** | C · STM32F429 · FreeRTOS | Подключение USB-сканера штрихкодов и вывод данных на экран | [![MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/Shikaree68/stm32_barcode_reader_plugin/blob/main/LICENSE) |
+| **[STM32 Barcode Reader](https://github.com/Shikaree68/stm32_barcode_reader_plugin)** | C · STM32F429 · FreeRTOS | Подключение USB-сканера штрихкодов и вывод данных на экран | [![CI](https://github.com/Shikaree68/stm32_barcode_reader_plugin/actions/workflows/ci.yml/badge.svg)](https://github.com/Shikaree68/stm32_barcode_reader_plugin/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/Shikaree68/stm32_barcode_reader_plugin/blob/main/LICENSE) |
 | **[cpp_join_server](https://github.com/Shikaree68/cpp_join_server)** | C++20 · Boost.Asio | Асинхронный TCP-сервер: таблицы, пересечение и симметрическая разность множеств | [![CI](https://github.com/Shikaree68/cpp_join_server/actions/workflows/ci.yml/badge.svg)](https://github.com/Shikaree68/cpp_join_server/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/Shikaree68/cpp_join_server/blob/main/LICENSE) |
 | **[Transport Catalogue](https://github.com/Shikaree68/cpp-transport-catalogue)** | C++ · Protobuf · JSON · SVG | Маршрутизатор по транспортной базе с построением карты кратчайшего маршрута | [![CI](https://github.com/Shikaree68/cpp-transport-catalogue/actions/workflows/ci.yml/badge.svg)](https://github.com/Shikaree68/cpp-transport-catalogue/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/Shikaree68/cpp-transport-catalogue/blob/main/LICENSE) |
 | **[Spreadsheet](https://github.com/Shikaree68/cpp-spreadsheet)** | C++ | Табличный процессор с формулами без GUI: парсинг выражений и вычисление ячеек | [![CI](https://github.com/Shikaree68/cpp-spreadsheet/actions/workflows/ci.yml/badge.svg)](https://github.com/Shikaree68/cpp-spreadsheet/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/Shikaree68/cpp-spreadsheet/blob/main/LICENSE) |
 
 ## Сейчас
 
-- Развиваю **Battle City**: выношу игровую логику в отдельную библиотеку, добавляю тесты на GoogleTest + CTest и CI.
+- Развиваю **Battle City**: игровая логика, 21 юнит-тест на GoogleTest + CTest, кроссплатформенный CI и готовые релизы.
 - Углубляюсь в embedded: STM32, FreeRTOS, USB Host, прошивки на C.
 - Ищу позицию C++-разработчика в системном ПО, embedded или компьютерной графике.
 
@@ -75,6 +80,9 @@
 ---
 
 <p align="center">
+  <a href="https://shikaree68.github.io/">
+    <img src="https://img.shields.io/badge/Портфолио-4F8CFF?style=flat-square&logo=googlechrome&logoColor=white" alt="Портфолио">
+  </a>
   <a href="https://t.me/Shikaree68">
     <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram">
   </a>

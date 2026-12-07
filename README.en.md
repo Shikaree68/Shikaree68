@@ -7,6 +7,9 @@
 </p>
 
 <p align="center">
+  <a href="https://shikaree68.github.io/">
+    <img src="https://img.shields.io/badge/Website-4F8CFF?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio website">
+  </a>
   <a href="https://github.com/Shikaree68?tab=repositories">
     <img src="https://img.shields.io/badge/Projects-181717?style=flat-square&logo=github&logoColor=white" alt="Projects">
   </a>
@@ -21,6 +24,8 @@ I write modern C++ (C++17/20). I'm comfortable with Linux/POSIX, network
 programming and STM32 microcontrollers. I enjoy problems that require
 understanding how things work under the hood: from TTY and syscalls to OpenGL
 and custom algorithms.
+
+Portfolio with project write-ups: **<https://shikaree68.github.io/>**.
 
 ## Stack
 
@@ -43,14 +48,14 @@ and custom algorithms.
 | :--- | :--- | :--- | :--- |
 | **[Battle City](https://github.com/Shikaree68/battle_city)** | C++20 · OpenGL 4.6 · GLFW | Educational remake of the classic: game loop, sprite renderer, AABB physics, JSON levels | [![CI](https://github.com/Shikaree68/battle_city/actions/workflows/ci.yml/badge.svg)](https://github.com/Shikaree68/battle_city/actions/workflows/ci.yml) [![Apache 2.0](https://img.shields.io/badge/license-Apache%202.0-blue?style=flat-square)](https://github.com/Shikaree68/battle_city/blob/main/LICENSE) |
 | **[AT-Modem Simulator](https://github.com/Shikaree68/at-modem-simulator)** | C++20 · Linux · POSIX | AT modem emulator: TTY/termios, a custom backtracking regex engine, unit tests | [![CI](https://github.com/Shikaree68/at-modem-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/Shikaree68/at-modem-simulator/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/Shikaree68/at-modem-simulator/blob/main/LICENSE) |
-| **[STM32 Barcode Reader](https://github.com/Shikaree68/stm32_barcode_reader_plugin)** | C · STM32F429 · FreeRTOS | USB barcode scanner integration with on-screen output | [![MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/Shikaree68/stm32_barcode_reader_plugin/blob/main/LICENSE) |
+| **[STM32 Barcode Reader](https://github.com/Shikaree68/stm32_barcode_reader_plugin)** | C · STM32F429 · FreeRTOS | USB barcode scanner integration with on-screen output | [![CI](https://github.com/Shikaree68/stm32_barcode_reader_plugin/actions/workflows/ci.yml/badge.svg)](https://github.com/Shikaree68/stm32_barcode_reader_plugin/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/Shikaree68/stm32_barcode_reader_plugin/blob/main/LICENSE) |
 | **[cpp_join_server](https://github.com/Shikaree68/cpp_join_server)** | C++20 · Boost.Asio | Asynchronous TCP server: tables, set intersection and symmetric difference | [![CI](https://github.com/Shikaree68/cpp_join_server/actions/workflows/ci.yml/badge.svg)](https://github.com/Shikaree68/cpp_join_server/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/Shikaree68/cpp_join_server/blob/main/LICENSE) |
 | **[Transport Catalogue](https://github.com/Shikaree68/cpp-transport-catalogue)** | C++ · Protobuf · JSON · SVG | Transport database router that renders the shortest route on a map | [![CI](https://github.com/Shikaree68/cpp-transport-catalogue/actions/workflows/ci.yml/badge.svg)](https://github.com/Shikaree68/cpp-transport-catalogue/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/Shikaree68/cpp-transport-catalogue/blob/main/LICENSE) |
 | **[Spreadsheet](https://github.com/Shikaree68/cpp-spreadsheet)** | C++ | GUI-less spreadsheet with formulas: expression parsing and cell evaluation | [![CI](https://github.com/Shikaree68/cpp-spreadsheet/actions/workflows/ci.yml/badge.svg)](https://github.com/Shikaree68/cpp-spreadsheet/actions/workflows/ci.yml) [![MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](https://github.com/Shikaree68/cpp-spreadsheet/blob/main/LICENSE) |
 
 ## Now
 
-- Building out **Battle City**: extracting game logic into a separate library, adding GoogleTest + CTest tests and CI.
+- Building out **Battle City**: game logic, 21 GoogleTest + CTest tests, cross-platform CI and ready-to-run releases.
 - Going deeper into embedded: STM32, FreeRTOS, USB Host, C firmware.
 - Looking for a C++ role in systems programming, embedded, or computer graphics.
 
@@ -75,6 +80,9 @@ and custom algorithms.
 ---
 
 <p align="center">
+  <a href="https://shikaree68.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-4F8CFF?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio">
+  </a>
   <a href="https://t.me/Shikaree68">
     <img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram">
   </a>
