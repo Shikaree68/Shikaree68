@@ -63,7 +63,6 @@
 <summary><b>Другие учебные и тестовые проекты</b></summary>
 
 - [cpp-search-server](https://github.com/Shikaree68/cpp-search-server) — поисковый сервер: индексация и ранжирование документов.
-- [cpp-calculator](https://github.com/Shikaree68/cpp-calculator) — калькулятор выражений на C++.
 - [cpp-simple-vector](https://github.com/Shikaree68/cpp-simple-vector) и [cpp-advanced-vector](https://github.com/Shikaree68/cpp-advanced-vector) — собственные реализации контейнера `vector`.
 - [Optional](https://github.com/Shikaree68/Optional) — реализация `std::optional`.
 - [cpp-single-linked-list](https://github.com/Shikaree68/cpp-single-linked-list) — односвязный список.
@@ -72,8 +71,6 @@
 - [CurvesTestTask](https://github.com/Shikaree68/CurvesTestTask) — кривые, DLL и параллельные вычисления.
 - [stm32_simple_task_pwm](https://github.com/Shikaree68/stm32_simple_task_pwm) — STM32: USB CDC и PWM по AT-команде.
 - [fly_bird](https://github.com/Shikaree68/fly_bird) — учебная 2D-игра в стиле Flappy Bird.
-- [summer_school_platformer_2d](https://github.com/Shikaree68/summer_school_platformer_2d) — 2D-платформер на Unity.
-- [corobus](https://github.com/Shikaree68/corobus) — задания курса по системному программированию (Linux).
 
 </details>
 
